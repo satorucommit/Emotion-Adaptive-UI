@@ -164,7 +164,7 @@ export function DemoContent() {
             </motion.section>
 
             {/* ── FEATURE CARDS ── */}
-            {cards.map((card, i) => (
+            {cards.map((card, _i) => (
                 <motion.div
                     key={card.title}
                     variants={fadeUp}

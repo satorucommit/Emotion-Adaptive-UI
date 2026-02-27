@@ -1,7 +1,6 @@
 import { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useTheme } from '../../hooks/useTheme';
-import { useEmotion } from '../../hooks/useEmotion';
 
 interface AdaptiveShellProps {
     children: React.ReactNode;
@@ -25,7 +24,6 @@ function injectCssVars(theme: ReturnType<typeof useTheme>) {
 
 export function AdaptiveShell({ children }: AdaptiveShellProps) {
     const theme = useTheme();
-    const { dominantEmotion } = useEmotion();
 
     useEffect(() => {
         injectCssVars(theme);

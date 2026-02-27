@@ -1,7 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { useTheme } from '../../hooks/useTheme';
-import { useEmotion } from '../../hooks/useEmotion';
 
 const PARTICLE_COUNT = 50;
 
@@ -18,7 +17,6 @@ function randBetween(a: number, b: number) {
 
 export function AdaptiveBackground() {
     const theme = useTheme();
-    const { dominantEmotion } = useEmotion();
     const canvasRef = useRef<HTMLCanvasElement>(null);
     const particlesRef = useRef<Particle[]>([]);
     const animRef = useRef<number>(0);
