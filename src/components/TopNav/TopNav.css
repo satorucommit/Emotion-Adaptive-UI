@@ -1,0 +1,106 @@
+.top-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 56px;
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    transition: background-color 0.8s ease;
+}
+
+/* ---- Logo ---- */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.nav-logo-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    transition: all 0.8s ease;
+}
+
+.nav-logo-text {
+    font-size: 15px;
+    letter-spacing: -0.02em;
+    transition: color 0.8s ease;
+}
+
+/* ---- State pill ---- */
+.nav-state {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: capitalize;
+    padding: 5px 14px;
+    border-radius: 100px;
+    transition: all 0.3s;
+}
+
+.nav-state-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    transition: all 0.5s;
+}
+
+.nav-live {
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    background: rgba(76, 175, 80, 0.2);
+    color: #4CAF50;
+    border: 1px solid rgba(76, 175, 80, 0.3);
+    padding: 2px 6px;
+    border-radius: 100px;
+    font-weight: 700;
+    animation: liveBlink 2s ease-in-out infinite;
+}
+
+@keyframes liveBlink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+}
+
+/* ---- Right ---- */
+.nav-right {
+    min-width: 80px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.nav-privacy {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(108, 142, 191, 0.5);
+    letter-spacing: 0.04em;
+    font-family: 'Inter', sans-serif;
+}
+
+@media (max-width: 480px) {
+    .nav-state {
+        display: none;
+    }
+
+    .nav-privacy span {
+        display: none;
+    }
+}

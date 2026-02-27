@@ -1,0 +1,204 @@
+/* =========================================
+   EMOTION HUD — Premium Redesign
+   ========================================= */
+
+.hud-root {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+/* ---- Toggle ---- */
+.hud-toggle {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    border: 1px solid;
+    cursor: pointer;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    backdrop-filter: blur(12px);
+    font-family: 'Inter', sans-serif;
+    order: 2;
+}
+
+/* ---- Panel ---- */
+.hud-panel {
+    width: 292px;
+    padding: 18px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    order: 1;
+}
+
+/* ---- Header ---- */
+.hud-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.hud-emoji {
+    font-size: 30px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.hud-header-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.hud-emotion-name {
+    font-size: 17px;
+    font-weight: 800;
+    text-transform: capitalize;
+    letter-spacing: -0.01em;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.hud-status-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.hud-live-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.hud-status-label {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.3);
+    letter-spacing: 0.06em;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ---- No face warning ---- */
+.hud-no-face {
+    font-size: 11px;
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1px solid;
+    margin-bottom: 12px;
+    letter-spacing: 0.02em;
+}
+
+/* ---- Bars ---- */
+.hud-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 14px;
+}
+
+.hud-bar-row {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.hud-bar-emoji {
+    font-size: 13px;
+    flex-shrink: 0;
+    width: 18px;
+    text-align: center;
+}
+
+.hud-bar-track {
+    flex: 1;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 100px;
+    overflow: hidden;
+}
+
+.hud-bar-fill {
+    height: 100%;
+    border-radius: 100px;
+    min-width: 0;
+    transition: box-shadow 0.4s;
+}
+
+.hud-bar-pct {
+    font-size: 10px;
+    font-weight: 600;
+    font-family: 'IBM Plex Mono', monospace;
+    width: 24px;
+    text-align: right;
+    flex-shrink: 0;
+    transition: color 0.3s;
+}
+
+.hud-bar-pct-active {
+    font-weight: 800;
+}
+
+/* ---- Override ---- */
+.hud-override {
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    padding-top: 12px;
+}
+
+.hud-override-title {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.25);
+    margin-bottom: 8px;
+    font-family: 'Inter', sans-serif;
+}
+
+.hud-override-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+}
+
+.hud-chip {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 10px;
+    border-radius: 9px;
+    border: 1px solid;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize;
+    letter-spacing: 0.03em;
+    transition: all 0.15s;
+    white-space: nowrap;
+}
+
+.hud-chip-active {
+    font-weight: 800;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 480px) {
+    .hud-root {
+        bottom: 12px;
+        right: 12px;
+    }
+
+    .hud-panel {
+        width: 260px;
+    }
+}

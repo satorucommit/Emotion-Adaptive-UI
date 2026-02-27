@@ -1,0 +1,5 @@
+﻿src/components/AdaptiveBackground/AdaptiveBackground.tsx(21,11): error TS6133: 'dominantEmotion' is declared but its value is never read.
+src/components/AdaptiveShell/AdaptiveShell.tsx(28,11): error TS6133: 'dominantEmotion' is declared but its value is never read.
+src/components/ConsentGate/ConsentGate.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/ConsentGate/ConsentGate.tsx(2,18): error TS6133: 'AnimatePresence' is declared but its value is never read.
+src/components/DemoContent/DemoContent.tsx(167,31): error TS6133: 'i' is declared but its value is never read.

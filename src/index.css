@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Nunito:wght@400;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Oswald:wght@400;600;700;900&family=IBM+Plex+Mono:wght@300;400;600&family=Righteous&family=Merriweather:wght@400;700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --theme-bg: #0F1117;
+  --theme-surface: #1A1D27;
+  --theme-primary: #6C8EBF;
+  --theme-text: #E0E4EF;
+  --theme-accent: #4A7AC7;
+  --theme-font-family: 'Inter', sans-serif;
+  --theme-font-size: 15px;
+  --theme-font-weight: 400;
+  --theme-letter-spacing: 0em;
+  --theme-line-height: 1.6;
+  --theme-border-radius: 16px;
+  --theme-shadow-color: rgba(108, 142, 191, 0.2);
+  --spacing-unit: 24px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--theme-bg, #0F1117);
+  color: var(--theme-text, #E0E4EF);
+  font-family: var(--theme-font-family, 'Inter', sans-serif);
+  font-size: var(--theme-font-size, 15px);
+  line-height: var(--theme-line-height, 1.6);
+  letter-spacing: var(--theme-letter-spacing, 0em);
+  overflow-x: hidden;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  position: relative;
+  isolation: isolate;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--theme-primary, #6C8EBF);
+  border-radius: 100px;
+  opacity: 0.4;
+}
+
+/* Selection */
+::selection {
+  background: var(--theme-primary, #6C8EBF);
+  color: #fff;
+}
+
+/* Focus */
+:focus-visible {
+  outline: 2px solid var(--theme-primary, #6C8EBF);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* No flash between themes */
+.adaptive-shell {
+  min-height: 100vh;
+  position: relative;
+  will-change: background-color;
+}
+
+/* Utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip: rect(0, 0, 0, 0);
+  overflow: hidden;
+}
